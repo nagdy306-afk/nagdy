@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Nova Shop | Checkout</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body data-page="checkout">
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html">Nova Shop</a>
+      <nav class="site-nav" id="site-nav">
+        <a href="index.html">Home</a>
+        <a href="products.html">Products</a>
+        <a href="about.html">About</a>
+        <a href="contact.html">Contact</a>
+        <a href="cart.html" class="cart-link">
+          Cart <span class="cart-count" id="nav-cart-count">0</span>
+        </a>
+      </nav>
+      <button class="nav-toggle" id="nav-toggle">Menu</button>
+    </div>
+  </header>
+
+  <main class="container checkout-page">
+    <section class="page-heading">
+      <p class="eyebrow">Checkout</p>
+      <h1>Complete your order</h1>
+      <p>Fill in your details and submit to simulate checkout.</p>
+    </section>
+
+    <section class="checkout-grid">
+      <form id="checkout-form" class="checkout-form">
+        <h2>Customer information</h2>
+        <label>
+          Full name
+          <input type="text" id="customer-name" required>
+        </label>
+        <label>
+          Email address
+          <input type="email" id="customer-email" required>
+        </label>
+        <label>
+          Shipping address
+          <textarea id="customer-address" rows="4" required></textarea>
+        </label>
+        <label>
+          Notes
+          <textarea id="customer-notes" rows="3"></textarea>
+        </label>
+        <button class="btn btn-primary" type="submit">Place order</button>
+        <p class="success-message" id="checkout-success"></p>
+      </form>
+
+      <aside class="order-summary" id="order-summary"></aside>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>&copy; 2026 Nova Shop.</p>
+    </div>
+  </footer>
+
+  <script src="js/app.js" defer></script>
+</body>
+</html>
